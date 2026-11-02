@@ -1,0 +1,392 @@
+[
+  {
+    "title": "The Firm",
+    "source": "https://www.blackstone.com/the-firm/",
+    "href": "/preview/?page=The%20Firm"
+  },
+  {
+    "title": "Our People",
+    "source": "https://www.blackstone.com/the-firm/our-people/",
+    "href": "/preview/?page=Our%20People"
+  },
+  {
+    "title": "Our Impact",
+    "source": "https://www.blackstone.com/our-impact/blackstone-charitable-foundation/",
+    "href": "/preview/?page=Our%20Impact"
+  },
+  {
+    "title": "Careers",
+    "source": "https://www.blackstone.com/careers/careers-blackstone/",
+    "href": "/preview/?page=Careers"
+  },
+  {
+    "title": "Institutional Investors",
+    "source": "https://www.blackstone.com/our-clients/overview/",
+    "href": "/preview/?page=Institutional%20Investors"
+  },
+  {
+    "title": "Financial Advisors",
+    "source": "https://www.blackstone.com/financial-advisors/",
+    "href": "/preview/?page=Financial%20Advisors"
+  },
+  {
+    "title": "Family Offices",
+    "source": "https://www.blackstone.com/family-offices-endowments-foundations/",
+    "href": "/preview/?page=Family%20Offices"
+  },
+  {
+    "title": "Insurers",
+    "source": "https://www.blackstone.com/our-businesses/credit-and-insurance-bxci/#Insurance",
+    "href": "/preview/?page=Insurers"
+  },
+  {
+    "title": "Defined Contribution",
+    "source": "https://www.blackstone.com/defined-contribution/",
+    "href": "/preview/?page=Defined%20Contribution"
+  },
+  {
+    "title": "Private Equity",
+    "source": "https://www.blackstone.com/our-businesses/private-equity/",
+    "href": "/preview/?page=Private%20Equity"
+  },
+  {
+    "title": "Real Estate",
+    "source": "https://www.blackstone.com/our-businesses/real-estate/",
+    "href": "/preview/?page=Real%20Estate"
+  },
+  {
+    "title": "Credit & Insurance",
+    "source": "https://www.blackstone.com/our-businesses/credit-and-insurance-bxci/",
+    "href": "/preview/?page=Credit%20%26%20Insurance"
+  },
+  {
+    "title": "Blackstone Multi-Asset Investing",
+    "source": "https://www.blackstone.com/our-businesses/blackstone-multi-asset-investing-bxma/",
+    "href": "/preview/?page=Blackstone%20Multi-Asset%20Investing"
+  },
+  {
+    "title": "Strategic Partners",
+    "source": "https://www.blackstone.com/our-businesses/strategic-partners/",
+    "href": "/preview/?page=Strategic%20Partners"
+  },
+  {
+    "title": "Tactical Opportunities",
+    "source": "https://www.blackstone.com/our-businesses/tactical-opportunities/",
+    "href": "/preview/?page=Tactical%20Opportunities"
+  },
+  {
+    "title": "Infrastructure",
+    "source": "https://www.blackstone.com/our-businesses/infrastructure/",
+    "href": "/preview/?page=Infrastructure"
+  },
+  {
+    "title": "Life Sciences",
+    "source": "https://www.blackstone.com/our-businesses/life-sciences/",
+    "href": "/preview/?page=Life%20Sciences"
+  },
+  {
+    "title": "Growth",
+    "source": "https://www.blackstone.com/our-businesses/blackstone-growth-bxg/",
+    "href": "/preview/?page=Growth"
+  },
+  {
+    "title": "Energy Transition Partners",
+    "source": "https://www.blackstone.com/our-businesses/blackstone-energy-transition-partners/",
+    "href": "/preview/?page=Energy%20Transition%20Partners"
+  },
+  {
+    "title": "Technology & Innovations",
+    "source": "https://www.blackstone.com/our-businesses/technology-and-innovations/",
+    "href": "/preview/?page=Technology%20%26%20Innovations"
+  },
+  {
+    "title": "Blackstone Operating Team",
+    "source": "https://www.blackstone.com/our-businesses/blackstone-operating-team",
+    "href": "/preview/?page=Blackstone%20Operating%20Team"
+  },
+  {
+    "title": "Blackstone Real Estate Income Trust (BREIT)",
+    "source": "https://www.breit.com/",
+    "href": "/preview/?page=Blackstone%20Real%20Estate%20Income%20Trust%20(BREIT)"
+  },
+  {
+    "title": "Blackstone Private Credit Fund (BCRED)",
+    "source": "https://www.bcred.com/",
+    "href": "/preview/?page=Blackstone%20Private%20Credit%20Fund%20(BCRED)"
+  },
+  {
+    "title": "Blackstone Private Multi-Asset Credit And Income Fund (BMACX)",
+    "source": "https://www.bmacx.com/",
+    "href": "/preview/?page=Blackstone%20Private%20Multi-Asset%20Credit%20And%20Income%20Fund%20(BMACX)"
+  },
+  {
+    "title": "Registered Products",
+    "source": "https://www.blackstone.com/our-businesses/registered-products/",
+    "href": "/preview/?page=Registered%20Products"
+  },
+  {
+    "title": "News",
+    "source": "https://www.blackstone.com/news/",
+    "href": "/preview/?page=News"
+  },
+  {
+    "title": "Press Releases",
+    "source": "https://www.blackstone.com/news/press/",
+    "href": "/preview/?page=Press%20Releases"
+  },
+  {
+    "title": "In The News",
+    "source": "https://www.blackstone.com/news/in-the-news/",
+    "href": "/preview/?page=In%20The%20News"
+  },
+  {
+    "title": "Insights",
+    "source": "https://www.blackstone.com/insights/",
+    "href": "/preview/?page=Insights"
+  },
+  {
+    "title": "Market Views",
+    "source": "https://www.blackstone.com/insights/market-views",
+    "href": "/preview/?page=Market%20Views"
+  },
+  {
+    "title": "Inside Blackstone",
+    "source": "https://www.blackstone.com/inside-blackstone/",
+    "href": "/preview/?page=Inside%20Blackstone"
+  },
+  {
+    "title": "Pattern Recognition",
+    "source": "https://www.blackstone.com/pattern-recognition/",
+    "href": "/preview/?page=Pattern%20Recognition"
+  },
+  {
+    "title": "Essentials Of Private Markets",
+    "source": "https://www.blackstone.com/pws/essentials-of-private-markets/",
+    "href": "/preview/?page=Essentials%20Of%20Private%20Markets"
+  },
+  {
+    "title": "Private Equity",
+    "source": "https://www.blackstone.com/pws/essentials-of-private-equity/",
+    "href": "/preview/?page=Private%20Equity"
+  },
+  {
+    "title": "Private Credit",
+    "source": "https://www.blackstone.com/pws/essentials-of-private-credit/",
+    "href": "/preview/?page=Private%20Credit"
+  },
+  {
+    "title": "Private Real Estate",
+    "source": "https://www.blackstone.com/pws/essentials-of-private-real-estate/",
+    "href": "/preview/?page=Private%20Real%20Estate"
+  },
+  {
+    "title": "Private Infrastructure",
+    "source": "https://www.blackstone.com/pws/essentials-of-private-infrastructure/",
+    "href": "/preview/?page=Private%20Infrastructure"
+  },
+  {
+    "title": "Hedge Funds",
+    "source": "https://www.blackstone.com/pws/essentials-of-hedge-funds/",
+    "href": "/preview/?page=Hedge%20Funds"
+  },
+  {
+    "title": "Inside Blackstone",
+    "source": "https://www.blackstone.com/inside-blackstone",
+    "href": "/preview/?page=Inside%20Blackstone"
+  },
+  {
+    "title": "Financial Advisors",
+    "source": "https://www.blackstone.com/pws/",
+    "href": "/preview/?page=Financial%20Advisors"
+  },
+  {
+    "title": "Blackstone University",
+    "source": "https://www.blackstone.com/pws/blackstone-university/",
+    "href": "/preview/?page=Blackstone%20University"
+  },
+  {
+    "title": "Accessing Private Markets",
+    "source": "https://www.blackstone.com/pws/accessing-private-markets/",
+    "href": "/preview/?page=Accessing%20Private%20Markets"
+  },
+  {
+    "title": "Allocating To Private Assets",
+    "source": "https://www.blackstone.com/pws/essentials-of-allocating-assets-to-private-markets/",
+    "href": "/preview/?page=Allocating%20To%20Private%20Assets"
+  },
+  {
+    "title": "Practice Management Resources",
+    "source": "https://www.blackstone.com/pws/practice-management-resources",
+    "href": "/preview/?page=Practice%20Management%20Resources"
+  },
+  {
+    "title": "Continuing Education",
+    "source": "https://www.blackstone.com/pws/continuing-education-program/",
+    "href": "/preview/?page=Continuing%20Education"
+  },
+  {
+    "title": "Companion Guide",
+    "source": "https://www.blackstone.com/insights/article/rethinking-asset-allocation-connecting-private-markets-to-client-goals/",
+    "href": "/preview/?page=Companion%20Guide"
+  },
+  {
+    "title": "Private Markets Allocator Tool",
+    "source": "https://www.blackstone.com/private-markets-allocator-tool/",
+    "href": "/preview/?page=Private%20Markets%20Allocator%20Tool"
+  },
+  {
+    "title": "Shareholders",
+    "source": "https://ir.blackstone.com/overview/default.aspx",
+    "href": "/preview/?page=Shareholders"
+  },
+  {
+    "title": "LP Login",
+    "source": "https://www.bxaccess.com/portal/",
+    "href": "/preview/?page=LP%20Login"
+  },
+  {
+    "title": "LinkedIn",
+    "source": "https://www.linkedin.com/company/blackstoneinc/",
+    "href": "/preview/?page=LinkedIn"
+  },
+  {
+    "title": "Instagram",
+    "source": "https://www.instagram.com/blackstone/",
+    "href": "/preview/?page=Instagram"
+  },
+  {
+    "title": "X (Twitter)",
+    "source": "https://twitter.com/blackstone",
+    "href": "/preview/?page=X%20(Twitter)"
+  },
+  {
+    "title": "Facebook",
+    "source": "https://www.facebook.com/blackstone",
+    "href": "/preview/?page=Facebook"
+  },
+  {
+    "title": "Our Offices",
+    "source": "https://www.blackstone.com/the-firm/our-offices/",
+    "href": "/preview/?page=Our%20Offices"
+  },
+  {
+    "title": "Transparency & Disclosure",
+    "source": "https://www.blackstone.com/transparency-disclosure/",
+    "href": "/preview/?page=Transparency%20%26%20Disclosure"
+  },
+  {
+    "title": "Legal",
+    "source": "https://www.blackstone.com/legal/",
+    "href": "/preview/?page=Legal"
+  },
+  {
+    "title": "Privacy Notice",
+    "source": "https://www.blackstone.com/privacy/",
+    "href": "/preview/?page=Privacy%20Notice"
+  },
+  {
+    "title": "Japan Disclaimer",
+    "source": "https://www.blackstone.com/japan-disclaimer/",
+    "href": "/preview/?page=Japan%20Disclaimer"
+  },
+  {
+    "title": "Phishing And Fraud Awareness",
+    "source": "https://www.blackstone.com/phishing-and-fraud-awareness/",
+    "href": "/preview/?page=Phishing%20And%20Fraud%20Awareness"
+  },
+  {
+    "title": "Do Not Sell Or Share My Personal Information",
+    "source": "https://www.blackstone.com/consumer-data-subject-rights/",
+    "href": "/preview/?page=Do%20Not%20Sell%20Or%20Share%20My%20Personal%20Information"
+  },
+  {
+    "title": "Financial Advisors",
+    "source": "http://www.blackstone.com/pws",
+    "href": "/preview/?page=Financial%20Advisors"
+  },
+  {
+    "title": "Breit.Com",
+    "source": "https://breit.com/",
+    "href": "/preview/?page=Breit.Com"
+  },
+  {
+    "title": "Bcred.Com",
+    "source": "https://bcred.com/",
+    "href": "/preview/?page=Bcred.Com"
+  },
+  {
+    "title": "Financial Advisors",
+    "source": "https://www.blackstone.com/pws",
+    "href": "/preview/?page=Financial%20Advisors"
+  },
+  {
+    "title": "Insights",
+    "source": "https://www.blackstone.com/pws/insights",
+    "href": "/preview/?page=Insights"
+  },
+  {
+    "title": "View Full Press Release",
+    "source": "https://www.blackstone.com/wp-content/uploads/sites/2/2026/10/Blackstone3Q26EarningsPressRelease.pdf",
+    "href": "/preview/?page=View%20Full%20Press%20Release"
+  },
+  {
+    "title": "View Supplemental Financial Data: PDF",
+    "source": "https://www.blackstone.com/wp-content/uploads/sites/2/2026/10/Blackstone3Q26SupplementalFinancialData.pdf",
+    "href": "/preview/?page=View%20Supplemental%20Financial%20Data%3A%20PDF"
+  },
+  {
+    "title": "Excel",
+    "source": "https://www.blackstone.com/blackstone3q26supplementalfinancialdata-2/",
+    "href": "/preview/?page=Excel"
+  },
+  {
+    "title": "Blackstone Announces Third Quarter 2026 Investor Call",
+    "source": "https://www.blackstone.com/news/press/blackstone-announces-third-quarter-2026-investor-call/",
+    "href": "/preview/?page=Blackstone%20Announces%20Third%20Quarter%202026%20Investor%20Call"
+  },
+  {
+    "title": "Listen To Webcast",
+    "source": "https://event.webcasts.com/starthere.jsp?ei=1777525&tp_key=e1c5d41eb8",
+    "href": "/preview/?page=Listen%20To%20Webcast"
+  },
+  {
+    "title": "Market Views: Compute Scarcity, Higher Rates, And Where We’Re Investing",
+    "source": "https://www.blackstone.com/insights/article/market-views-compute-scarcity-higher-rates-and-where-were-investing/",
+    "href": "/preview/?page=Market%20Views%3A%20Compute%20Scarcity%2C%20Higher%20Rates%2C%20And%20Where%20We%E2%80%99Re%20Investing"
+  },
+  {
+    "title": "Market Views",
+    "source": "https://www.blackstone.com/insights/market-views/",
+    "href": "/preview/?page=Market%20Views"
+  },
+  {
+    "title": "Stephen Schwarzman Featured In Nikkei'S \"My Personal History\" Series",
+    "source": "https://www.blackstone.com/insights/article/nikkei-my-personal-history/",
+    "href": "/preview/?page=Stephen%20Schwarzman%20Featured%20In%20Nikkei'S%20%22My%20Personal%20History%22%20Series"
+  },
+  {
+    "title": "Firm News",
+    "source": "https://www.blackstone.com/insights/firm-news/",
+    "href": "/preview/?page=Firm%20News"
+  },
+  {
+    "title": "Where’S The Beef? Blackstone’S Jon Gray On The Payoff From The Enormous CapEx Spend | Sept ’26",
+    "source": "https://www.blackstone.com/insights/article/wheres-the-beef-blackstones-jon-gray-on-the-payoff-from-the-enormous-capex-spend-sept-26/",
+    "href": "/preview/?page=Where%E2%80%99S%20The%20Beef%3F%20Blackstone%E2%80%99S%20Jon%20Gray%20On%20The%20Payoff%20From%20The%20Enormous%20CapEx%20Spend%20%7C%20Sept%20%E2%80%9926"
+  },
+  {
+    "title": "2026 Mid-Year Investment Perspectives",
+    "source": "https://www.blackstone.com/insights/article/2026-mid-year-investment-perspectives/",
+    "href": "/preview/?page=2026%20Mid-Year%20Investment%20Perspectives"
+  },
+  {
+    "title": "Investment Strategy",
+    "source": "https://www.blackstone.com/insights/investment-strategy/",
+    "href": "/preview/?page=Investment%20Strategy"
+  },
+  {
+    "title": "Privacy Policy",
+    "source": "https://www.blackstone.com/privacy",
+    "href": "/preview/?page=Privacy%20Policy"
+  }
+]

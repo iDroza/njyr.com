@@ -1,0 +1,15 @@
+---
+import { visiblePages, type Page } from '../lib/pages';
+import ContentPage from '../layouts/ContentPage.astro';
+export async function getStaticPaths() {
+  return (await visiblePages())
+    .filter((page) => page.id !== 'home')
+    .map((page) => ({ params: { slug: page.id }, props: { page } }));
+}
+interface Props {
+  page: Page;
+}
+const { page } = Astro.props;
+---
+
+<ContentPage page={page} />

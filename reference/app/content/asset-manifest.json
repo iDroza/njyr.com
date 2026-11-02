@@ -1,0 +1,127 @@
+[
+  {
+    "url": "https://www.blackstone.com/wp-content/uploads/sites/2/2026/09/Module_Hero_Nav-1.png",
+    "file": "/blackstone/1a65bd85f691d080.png",
+    "kind": "image"
+  },
+  {
+    "url": "https://www.blackstone.com/wp-content/uploads/sites/2/2026/08/asset_allocation_tool_graphic_592x774_c_v1-1.png",
+    "file": "/blackstone/169c44b6f33f2d8a.bin",
+    "kind": "image"
+  },
+  {
+    "url": "https://blackstone.scene7.com/is/image/blackstone/Module_Hero_Pod?wid=3296&hei=1412&qlt=100&op_sharpen=1&fmt=avif",
+    "file": "/blackstone/51cb4edcce4d055d.avif",
+    "kind": "image"
+  },
+  {
+    "url": "https://blackstone.scene7.com/is/image/blackstone/PR_Homepage-Carousel-Image-1",
+    "file": "/blackstone/6935ad587ae7b40d.jpg",
+    "kind": "image"
+  },
+  {
+    "url": "https://blackstone.scene7.com/is/image/blackstone/Results_1-1?wid=800&hei=1066",
+    "file": "/blackstone/befcd32ba15ac060.jpg",
+    "kind": "image"
+  },
+  {
+    "url": "https://blackstone.scene7.com/is/image/blackstone/JGMV_October2026_Thumbnail_776x1034?wid=776&hei=1034&qlt=100&op_sharpen=1&fmt=avif",
+    "file": "/blackstone/2cf6da168f1f03b0.avif",
+    "kind": "image"
+  },
+  {
+    "url": "https://blackstone.scene7.com/is/image/blackstone/SASMPHInsightsthumbnail?wid=1552&hei=2068&qlt=100&op_sharpen=1&fmt=avif",
+    "file": "/blackstone/598b256384a6695d.avif",
+    "kind": "image"
+  },
+  {
+    "url": "https://blackstone.scene7.com/is/image/blackstone/2026_CIO_Thumbnail_Web_776x1034_v1_01?wid=1552&hei=2068&qlt=100&op_sharpen=1&fmt=avif",
+    "file": "/blackstone/d8aa1be4af87b484.avif",
+    "kind": "image"
+  },
+  {
+    "url": "https://blackstone.scene7.com/is/image/blackstone/OCIO_592x774?wid=1184&hei=1548&qlt=100&op_sharpen=1&fmt=avif",
+    "file": "/blackstone/5382403c1e4f6558.avif",
+    "kind": "image"
+  },
+  {
+    "url": "https://www.blackstone.com/wp-content/themes/blackstone-v2/dist/images/icon-192.png",
+    "file": "/blackstone/0e33927798b9fd5b.png",
+    "kind": "image"
+  },
+  {
+    "url": "https://www.blackstone.com/wp-content/plugins/gutenberg/build/styles/block-library/theme.css?m=1762356212g",
+    "file": "/blackstone/24c3b00ed7c1b550.css",
+    "kind": "stylesheet"
+  },
+  {
+    "url": "https://www.blackstone.com/_static/??-eJzTLy/QzcxLzilNSS3WzyrWz01NyUxMzUnNTc0rQeEU5CRWphbp5qSmJyZX6uVm5uklFxfr6OPTDpRD5sM02efaGppbGhsZmBoYGAAARK8u1g==",
+    "file": "/blackstone/5aaab3db9af6ec1d.css",
+    "kind": "stylesheet"
+  },
+  {
+    "url": "https://www.blackstone.com/wp-content/mu-plugins/search/elasticpress/dist/css/related-posts-block-styles.min.css?m=1793401068g",
+    "file": "/blackstone/a6563bff0b9b3c85.css",
+    "kind": "stylesheet"
+  },
+  {
+    "url": "https://www.blackstone.com/_static/??-eJydkM2OwjAMhF+INPysQBwQj4JCYsAQu23swLJPv6bckJAo15n5Rprxt84hx1wTiI8iPgU5YWxZGkJuTJl4i5igwOq7XI/I4vuKf46CKBTH8KsDGhgpKIyDzn2FcncVv8EawyRjMqdo/ryhABsDxQcR0OfwXsgNQdF7HjHiXVdsidoRDypQl+0+s4h3XbEvbeArricgi+xziBfRlsFd5z6hPF85lCGWHtiWNrPVerGcLmfTn383LLha",
+    "file": "/blackstone/eb416f9d9b4818f8.css",
+    "kind": "stylesheet"
+  },
+  {
+    "url": "https://www.blackstone.com/wp-content/themes/blackstone-v2/assets/css/frontend/components/print.css?m=1793605795g",
+    "file": "/blackstone/48c1ef4fd65dc044.css",
+    "kind": "stylesheet"
+  },
+  {
+    "url": "https://players.brightcove.net/videojs-pip/1/videojs-pip.css?ver=2.8.1",
+    "file": "/blackstone/a9681179f40d192b.css",
+    "kind": "stylesheet"
+  },
+  {
+    "url": "https://www.blackstone.com/wp-content/plugins/brightcove-video-connect/assets/css/brightcove_playlist.min.css?m=1490021776g",
+    "file": "/blackstone/6ab0598f5ccf2f87.css",
+    "kind": "stylesheet"
+  },
+  {
+    "url": "https://www.blackstone.com/wp-content/themes/blackstone-v2/dist/fonts/guardian/guardian-sans-light.woff2",
+    "file": "/blackstone/05a262ed7ec19ba1.woff2",
+    "kind": "font"
+  },
+  {
+    "url": "https://www.blackstone.com/wp-content/themes/blackstone-v2/dist/fonts/guardian/guardian-sans-light-italic.woff2",
+    "file": "/blackstone/0493c785cad3811a.woff2",
+    "kind": "font"
+  },
+  {
+    "url": "https://www.blackstone.com/wp-content/themes/blackstone-v2/dist/fonts/guardian/guardian-sans-regular.woff2",
+    "file": "/blackstone/109f92a600a42fd7.woff2",
+    "kind": "font"
+  },
+  {
+    "url": "https://www.blackstone.com/wp-content/themes/blackstone-v2/dist/fonts/guardian/guardian-sans-regular-italic.woff2",
+    "file": "/blackstone/42d0e35a68a77b54.woff2",
+    "kind": "font"
+  },
+  {
+    "url": "https://www.blackstone.com/wp-content/themes/blackstone-v2/dist/fonts/guardian/guardian-sans-medium.woff2",
+    "file": "/blackstone/c532f2384686115d.woff2",
+    "kind": "font"
+  },
+  {
+    "url": "https://www.blackstone.com/wp-content/themes/blackstone-v2/dist/fonts/sanomat/sanomat-light.woff2",
+    "file": "/blackstone/697c2a7a10522cf3.woff2",
+    "kind": "font"
+  },
+  {
+    "url": "https://www.blackstone.com/wp-content/themes/blackstone-v2/dist/fonts/sanomat/sanomat-regular.woff2",
+    "file": "/blackstone/722820250fc17250.woff2",
+    "kind": "font"
+  },
+  {
+    "url": "https://www.blackstone.com/wp-content/themes/blackstone-v2/dist/fonts/sanomat/sanomat-medium.woff2",
+    "file": "/blackstone/bc76b6caf3b3554d.woff2",
+    "kind": "font"
+  }
+]

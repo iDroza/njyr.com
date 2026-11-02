@@ -1,0 +1,41 @@
+---
+import header from '../content/header.html?raw';
+import footer from '../content/footer.html?raw';
+import stylesheets from '../content/stylesheets.json';
+const { title = 'Blackstone reference homepage | NJYR' } = Astro.props;
+---
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="description" content="Blackstone homepage reference copy for NJYR. Blackstone's company facts and investments are reference content, not NJYR's track record." />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; media-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+    <title>{title}</title>
+    <link rel="icon" href="/blackstone/0e33927798b9fd5b.png" />
+    {stylesheets.map(sheet => <link rel="stylesheet" href={sheet.href} media={sheet.media} />)}
+    <link rel="stylesheet" href="/reference.css" />
+    <script src="/reference.js" is:inline defer></script>
+  </head>
+  <body class="home page-template-default page page-id-19945 wp-embed-responsive bx-lang-en">
+    <div id="page" class="site">
+      <Fragment set:html={header} />
+      <main id="primary" class="site__main site-main"><slot /></main>
+      <Fragment set:html={footer} />
+      <aside class="reference-notice">Blackstone reference copy for NJYR. Company facts, investments and track record shown belong to Blackstone.</aside>
+    </div>
+    <div class="primary-nav__backdrop primary-nav__backdrop--hidden"></div>
+    <dialog id="reference-search" class="reference-dialog">
+      <button class="reference-close" aria-label="Close search">×</button>
+      <h2>Search the site</h2>
+      <label for="reference-search-input">Search the page directory</label>
+      <input id="reference-search-input" type="search" placeholder="What are you looking for?" />
+      <div id="reference-search-results"></div>
+    </dialog>
+    <dialog id="reference-info" class="reference-dialog">
+      <button class="reference-close" aria-label="Close dialog">×</button>
+      <h2 id="reference-info-title"></h2><p id="reference-info-copy"></p>
+    </dialog>
+  </body>
+</html>

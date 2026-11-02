@@ -1,0 +1,164 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Section from '../../components/Section.astro';
+import PageCard from '../../components/PageCard.astro';
+import LinkButton from '../../components/LinkButton.astro';
+import FAQ from '../../components/FAQ.astro';
+import CallToAction from '../../components/CallToAction.astro';
+import { allPages, preview, pagePath } from '../../lib/pages';
+export function getStaticPaths() {
+  return preview
+    ? ['pages', 'components'].map((tool) => ({
+        params: { workspace: '_dev', tool },
+      }))
+    : [];
+}
+const directory = Astro.params.tool === 'pages';
+const pages = await allPages();
+const published = pages.filter(
+  (page) => page.data.status === 'published',
+).length;
+const title = directory
+  ? 'The next chapter, page by page.'
+  : 'One system. Every page.';
+---
+
+<BaseLayout
+  title={directory ? 'Page directory' : 'Component library'}
+  description="Local development tools for building the NJYR & Co. website."
+  noindex
+>
+  <section class="container page-hero">
+    <p class="eyebrow">NJYR & Co. / Build workspace</p>
+    <h1>{title}</h1>
+    <p class="lede">
+      {directory
+        ? 'Every planned page has a home. Open a draft, review its brief, and build it using the shared components.'
+        : 'Reusable foundations for resource guides, service pages, quizzes, and the journeys between them.'}
+    </p>
+    <div class="button-row">
+      <LinkButton href={directory ? '/_dev/components/' : '/_dev/pages/'}>
+        {directory ? 'Explore components' : 'View page directory'}
+      </LinkButton>
+      <LinkButton href="/" variant="secondary">
+        Preview homepage
+      </LinkButton>
+    </div>
+  </section>
+  {directory ? (
+    <div class="container">
+      <div class="dev-stats">
+        <span class="status">{pages.length} pages</span>
+        <span class="status">{pages.length - published} drafts</span>
+        <span class="status">{published} published</span>
+      </div>
+      <div class="dev-table-wrap">
+        <table class="dev-table">
+          <caption class="eyebrow">Page registry</caption>
+          <thead>
+            <tr>
+              <th scope="col">Page</th>
+              <th scope="col">Template</th>
+              <th scope="col">Status</th>
+              <th scope="col">Build brief</th>
+            </tr>
+          </thead>
+          <tbody>
+            {pages.map((page) => (
+              <tr>
+                <td>
+                  <a href={pagePath(page.id)}>{page.data.title}</a>
+                  <br />
+                  <code>{pagePath(page.id)}</code>
+                </td>
+                <td>{page.data.kind}</td>
+                <td>
+                  <span class="status">{page.data.status}</span>
+                </td>
+                <td>
+                  <details>
+                    <summary>View brief & source</summary>
+                    <p>
+                      <code>src/content/pages/{page.id}.md</code>
+                    </p>
+                    <ul>
+                      {page.data.brief.map((item) => (
+                        <li>{item}</li>
+                      ))}
+                    </ul>
+                  </details>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  ) : (
+    <>
+      <Section title="Color & character" eyebrow="01 / Design tokens">
+        <div class="swatches">
+          {[
+            ['Background', 'var(--color-bg)'],
+            ['Surface', 'var(--color-surface)'],
+            ['Accent', 'var(--color-accent)'],
+            ['Action', 'var(--color-button)'],
+          ].map(([label, color]) => (
+            <div class="swatch">
+              <span style={{ background: color }}></span>
+              <strong>{label}</strong>
+              <br />
+              <code>{color}</code>
+            </div>
+          ))}
+        </div>
+      </Section>
+      <Section title="Useful paths forward" eyebrow="02 / Resource cards">
+        <div class="card-grid">
+          <PageCard
+            title="Buyers Guide"
+            description="A shared card for guides, topics, and next steps."
+            href="/buyers-guide/"
+            label="For buyers"
+          />
+          <PageCard
+            title="Seller Resources"
+            description="Cards inherit spacing, typography, and responsive layout."
+            href="/seller-resources/"
+            label="For sellers"
+          />
+          <PageCard
+            title="Home Ownership"
+            description="Use the same components throughout the site."
+            href="/home-ownership/"
+            label="For owners"
+          />
+        </div>
+      </Section>
+      <Section title="Answers, without friction" eyebrow="03 / Disclosure">
+        <FAQ
+          items={[
+            {
+              question: 'How do I add a page?',
+              answer:
+                'Run npm run page:new with a title, slug, and template. Then edit its Markdown file and preview the route.',
+            },
+            {
+              question: 'Where do shared design changes go?',
+              answer:
+                'Edit src/styles/tokens.css for colors and sizing. Edit components and layouts to update every page that uses them.',
+            },
+          ]}
+        />
+      </Section>
+      <Section title="A clear next step" eyebrow="04 / Call to action">
+        <CallToAction
+          title="Build the next page."
+          description="Start from the page directory and use its build brief to guide the next piece of work."
+          href="/_dev/pages/"
+          label="Open the directory"
+        />
+      </Section>
+    </>
+  )}
+</BaseLayout>

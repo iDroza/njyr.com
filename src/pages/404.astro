@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import LinkButton from '../components/LinkButton.astro';
+---
+
+<BaseLayout
+  title="Page not found"
+  description="This page could not be found. Return to the NJYR & Co. homepage."
+  noindex
+  canonicalPath="/404.html"
+>
+  <section class="container holding">
+    <p class="eyebrow">404</p>
+    <h1>A different direction.</h1>
+    <p>We couldn’t find that page.</p>
+    <LinkButton href="/">Back to home</LinkButton>
+  </section>
+</BaseLayout>

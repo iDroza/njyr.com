@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.preview/
+.astro/
+.env
+.env.*
+!.env.example
+qa/
+test-results/
+playwright-report/
+*.log
+.DS_Store
+
+reference/blackstone/
+dist-reference/
+

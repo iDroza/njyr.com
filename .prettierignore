@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.preview/
+.astro/
+qa/
+test-results/
+playwright-report/
+package-lock.json
+index.html
+
+reference/
+dist-reference/
+

@@ -1,0 +1,18 @@
+---
+import LinkButton from './LinkButton.astro';
+interface Props {
+  title: string;
+  description: string;
+  href: string;
+  label: string;
+}
+const { title, description, href, label } = Astro.props;
+---
+
+<aside class="cta">
+  <div>
+    <h2>{title}</h2>
+    <p>{description}</p>
+  </div>
+  <LinkButton href={href}>{label}</LinkButton>
+</aside>

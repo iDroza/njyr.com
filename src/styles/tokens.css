@@ -1,0 +1,14 @@
+:root {
+  color-scheme: dark;
+  --color-bg: #111013;
+  --color-surface: #1b191f;
+  --color-text: #f6f4f8;
+  --color-muted: #b5afbd;
+  --color-accent: #be8fff;
+  --color-button: #8400dc;
+  --color-border: #38333f;
+  --font-body: 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif;
+  --content-width: 1160px;
+  --space-section: clamp(3rem, 7vw, 6rem);
+  --radius: 0.5rem;
+}

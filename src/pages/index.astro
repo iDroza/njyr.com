@@ -1,0 +1,21 @@
+---
+import { getEntry } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ContentPage from '../layouts/ContentPage.astro';
+import { site } from '../config/site.mjs';
+import { preview } from '../lib/pages';
+const page = await getEntry('pages', 'home');
+if (!page) throw new Error('Missing src/content/pages/home.md');
+---
+
+{preview || page.data.status === 'published' ? (
+  <ContentPage page={page} />
+) : (
+  <BaseLayout title={site.name} description={site.description} noindex>
+    <section class="container holding">
+      <p class="eyebrow">NJYR & Co.</p>
+      <h1>{site.tagline}</h1>
+      <p>A new chapter is taking shape.</p>
+    </section>
+  </BaseLayout>
+)}

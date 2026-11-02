@@ -1,0 +1,87 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from './BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import PageCard from '../components/PageCard.astro';
+import { visiblePages, pagePath, type Page } from '../lib/pages';
+import { pageFeatures } from '../features/registry';
+interface Props {
+  page: Page;
+}
+const { page } = Astro.props;
+const { Content, headings } = await render(page);
+const related = (await visiblePages()).filter((item) =>
+  page.data.related.includes(item.id),
+);
+const toc = headings.filter((heading) => heading.depth === 2);
+const Feature = pageFeatures[page.id];
+---
+
+<BaseLayout
+  title={page.data.title}
+  description={page.data.description}
+  noindex={page.data.status === 'draft'}
+>
+  <div class="container">
+    {page.id !== 'home' && <Breadcrumbs title={page.data.title} />}
+    <header
+      class:list={[
+        'page-hero',
+        { 'page-hero--home': page.data.kind === 'home' },
+      ]}
+    >
+      <p class="eyebrow">{page.data.eyebrow ?? 'NJYR & Co.'}</p>
+      <h1>{page.data.title}</h1>
+      <p class="lede">{page.data.description}</p>
+    </header>
+    {page.data.status === 'draft' && (
+      <aside class="draft-notice">
+        <strong>Draft page</strong>
+        <span>
+          Content and functionality are still being developed. This page is
+          excluded from the production build.
+        </span>
+      </aside>
+    )}
+    {Feature && <Feature page={page} />}
+    <div
+      class:list={[
+        'content-layout',
+        {
+          'content-layout--article':
+            page.data.kind === 'article' && toc.length > 0,
+        },
+      ]}
+    >
+      {page.data.kind === 'article' && toc.length > 0 && (
+        <nav class="toc" aria-label="On this page">
+          <p class="eyebrow">On this page</p>
+          <ul>
+            {toc.map((heading) => (
+              <li>
+                <a href={`#${heading.slug}`}>{heading.text}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
+      <article class="prose">
+        <Content />
+      </article>
+    </div>
+    {related.length > 0 && (
+      <section class="related" aria-labelledby="related-title">
+        <h2 id="related-title">Explore more</h2>
+        <div class="card-grid">
+          {related.map((item) => (
+            <PageCard
+              href={pagePath(item.id)}
+              title={item.data.title}
+              description={item.data.description}
+            />
+          ))}
+        </div>
+      </section>
+    )}
+  </div>
+</BaseLayout>

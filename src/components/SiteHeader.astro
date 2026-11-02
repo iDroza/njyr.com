@@ -1,0 +1,44 @@
+---
+import { navigation, site } from '../config/site.mjs';
+import { navigationLinks } from '../lib/pages';
+const links = await navigationLinks(navigation.primary);
+const current = Astro.url.pathname;
+---
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="wordmark" href="/" aria-label={`${site.name} home`}>
+      NJYR<span aria-hidden="true">.</span>
+      <small>& Co.</small>
+    </a>
+    {links.length > 0 && (
+      <>
+        <nav class="desktop-nav" aria-label="Main navigation">
+          {links.map((link) => (
+            <a
+              href={link.href}
+              aria-current={current === link.href ? 'page' : undefined}
+            >
+              {link.label}
+            </a>
+          ))}
+        </nav>
+        <details class="mobile-menu">
+          <summary>
+            Menu <span aria-hidden="true">＋</span>
+          </summary>
+          <nav aria-label="Mobile navigation">
+            {links.map((link) => (
+              <a
+                href={link.href}
+                aria-current={current === link.href ? 'page' : undefined}
+              >
+                {link.label}
+              </a>
+            ))}
+          </nav>
+        </details>
+      </>
+    )}
+  </div>
+</header>
