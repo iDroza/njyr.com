@@ -1,5 +1,9 @@
 # Homepage coverage — November 2, 2026
 
+## Subsequent branding pass
+
+Visible branding, shared wordmarks, metadata, filler titles, podcast artwork and favicon now use NJYR & Co. The reference footer notice has been removed. The user explicitly requested retaining all figures until the following pass; all 24 numeric values in the homepage text were checked against the prior commit and remain unchanged. The figures and remaining reference content are not verified NJYR facts. The original capture coverage below describes the source of this design; its branding and footer-notice descriptions have been superseded by this pass.
+
 ## Scope
 
 The user narrowed this phase to getting the homepage live with filler links. This is not a complete Blackstone website clone. The article archive, biography archive, interior pages, external affiliated sites and authenticated systems are not implemented or published.

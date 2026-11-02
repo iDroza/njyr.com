@@ -110,13 +110,13 @@
   }
   $$('a[href="#footnote1"]').forEach(a => a.addEventListener('click', e => {
     e.preventDefault();
-    showInfo('Blackstone reference information', 'The alternative asset manager ranking and assets under management are Blackstone’s published company information. They are not NJYR’s assets, investments or track record.');
+    showInfo('Website information', 'Figures and reference content are retained for the current website design pass. Content updates will follow.');
   }));
   $$('a[href="#contact-us"]').forEach(a => a.addEventListener('click', e => {
     e.preventDefault(); location.href = '/preview/?page=Contact%20Us';
   }));
   $$('a').filter(a => /Manage Cookies/i.test(a.textContent)).forEach(a => a.addEventListener('click', e => {
-    e.preventDefault(); showInfo('Cookie preferences', 'This reference copy does not load Blackstone’s cookies, analytics or advertising. No optional tracking cookies are used.');
+    e.preventDefault(); showInfo('Cookie preferences', 'No optional tracking cookies are used.');
   }));
   $$('.reference-close').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
   $$('dialog').forEach(dialog => dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); }));
@@ -137,7 +137,7 @@
     $('.reference-form-status', form).textContent = 'Preview only — nothing was sent. Subscription delivery will be connected during customization.';
   }));
   const title = $('#placeholder-title');
-  if (title) { title.textContent = new URLSearchParams(location.search).get('page') || 'Page preview'; document.title = `${title.textContent} | NJYR preview`; }
+  if (title) { title.textContent = new URLSearchParams(location.search).get('page') || 'Page preview'; document.title = `${title.textContent} | NJYR & Co.`; }
   if (!reducedMotion.matches && 'IntersectionObserver' in window) {
     const observer = new IntersectionObserver(entries => entries.forEach(entry => {
       if (entry.isIntersecting) { entry.target.classList.add('reference-revealed'); observer.unobserve(entry.target); }

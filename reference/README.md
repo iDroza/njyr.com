@@ -1,6 +1,6 @@
-# Blackstone reference homepage
+# NJYR & Co. homepage
 
-This is the first, homepage-only phase requested for NJYR. It retains Blackstone branding and reference facts. It does not describe NJYR's investments, assets or track record. The user confirmed permission to reuse the source material.
+This is the homepage-only phase requested for NJYR. The November 2 branding pass replaces visible Blackstone branding with NJYR & Co. and removes the reference footer. At the user's explicit direction, the existing figures and other content remain for the following pass; they are not verified NJYR company facts. The user confirmed permission to reuse the source material.
 
 ## Run locally
 
@@ -23,7 +23,8 @@ npm run preview:reference
 
 - `app/content/home.html`: editable homepage sections.
 - `app/content/header.html` and `footer.html`: shared navigation and footer.
-- `app/layouts/ReferenceLayout.astro`: document shell, local dialogs, reference notice and security policy.
+- `app/layouts/ReferenceLayout.astro`: document shell, local dialogs, metadata and security policy.
+- `public/brand/`: editable NJYR SVG artwork and favicon.
 - `public/reference.js` and `reference.css`: local interaction behavior and CSS adjustments.
 - `public/blackstone/`: 25 captured images, fonts and stylesheets; source URLs are recorded in `app/content/asset-manifest.json`.
 - `app/content/links.json`: 78 source destinations rewritten to filler pages.
@@ -32,7 +33,7 @@ npm run preview:reference
 
 The original work in `src/`, `public/`, and the legacy root `index.html` is preserved. Do not switch the hosting output back to `dist/` until intentionally replacing the reference homepage with the original app.
 
-`scripts/import-reference-home.mjs` is a repeatable importer for the locally captured source. The capture is intentionally excluded from Git. Regeneration is optional; normal editing and builds use the committed sanitized fragments and assets, with no dependency on Blackstone or the capture folder.
+`scripts/import-reference-home.mjs` is an archival importer for the locally captured source. Do not rerun it over the branded fragments: it restores the original reference content. The capture is intentionally excluded from Git. Normal editing and builds use the committed sanitized fragments and assets, with no dependency on Blackstone or the capture folder.
 
 ## Hosting
 

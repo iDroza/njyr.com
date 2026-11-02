@@ -2,7 +2,7 @@
 
 ## Live reference homepage
 
-The current live site at https://njyr.com is the Blackstone reference homepage requested on November 2, 2026. Run `npm run dev:reference` for local editing, or `npm run build:reference` to generate `dist-reference/`. Cloudflare Pages project `njyr-com` deploys that output from `main` in `iDroza/njyr.com`.
+The current live site at https://njyr.com is the NJYR & Co. homepage, built from the reference design requested on November 2, 2026. The branding pass retains the existing figures for the next content pass, as explicitly requested. Run `npm run dev:reference` for local editing, or `npm run build:reference` to generate `dist-reference/`. Cloudflare Pages project `njyr-com` deploys that output from `main` in `iDroza/njyr.com`.
 
 See [reference/README.md](reference/README.md) for editing and [reference/COVERAGE.md](reference/COVERAGE.md) for scope and verification. The original Astro scaffold described below remains intact in `src/`; its commands still work independently. Its older deployment instructions do not describe the currently active reference homepage.
 
